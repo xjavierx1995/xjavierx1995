@@ -1,6 +1,6 @@
 # Hi, I'm Javier Rodríguez 👋
 
-**Senior Full-Stack Developer · AI-Augmented Engineering**
+**Senior Full-Stack Developer · AI-Augmented Engineering**<br>
 TypeScript · React · Vue · Node.js · Laravel — Remote
 
 I build complete web products, from spec to production, with an AI-augmented workflow.
