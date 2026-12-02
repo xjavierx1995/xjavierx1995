@@ -1,26 +1,74 @@
-### Hi there! I'm Javier Rodríguez 👋
+# Hi, I'm Javier Rodríguez 👋
 
-# 💫 About Me:
-🌱 I’m currently learning nestjs, I wish to be a fullsctack developer<br>👯 I’m looking to collaborate on all projects that makes me grow<br>💬 Ask me about Vue, Angular, Ionic or whatever you whant to know about frontend 😋<br>👨‍💻 All of my projects are available at https://github.com/xjavierx1995?tab=repositories<br>📄 Know about my experiences https://drive.google.com/file/d/12ckb7baU1UzOFPNhypPoR3AKMpRX23p4/view?usp=sharing<br>📫 How to reach me xjavierx1995@gmail.com<br>⚡ Fun fact I'm good in english but very shy to speak it 😅
+**Senior Full-Stack Developer · AI-Augmented Engineering**
+TypeScript · React · Vue · Node.js · Laravel — Remote
 
+I build complete web products, from spec to production, with an AI-augmented workflow.
+6+ years shipping web apps, mobile apps and enterprise APIs, including insurance-sector platforms for clients in Chile.
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/profile.php?id=100000882814392) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/ajavier_/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/javier-rodr%c3%adguez-93a61619a/) 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Ionic](https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Vuetify](https://img.shields.io/badge/Vuetify-1867C0?style=for-the-badge&logo=vuetify&logoColor=AEDDFF) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=xjavierx1995&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=xjavierx1995&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=xjavierx1995&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=xjavierx1995&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### 😂 Random Dev Meme
-<img src='https://randommeme-five.vercel.app/' style="height: 400px;"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/javier-rodr%C3%ADguez-93a61619a/)
+[![Email](https://img.shields.io/badge/Email-xjavierx1995%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:xjavierx1995@gmail.com)
+![Open to remote roles](https://img.shields.io/badge/Open_to-remote_full--stack_roles-2ea44f?style=flat)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=xjavierx1995&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🤖 How I build with AI
+
+```mermaid
+flowchart LR
+    A[User story] --> B[Spec<br/>OpenSpec]
+    B --> C[Agent implements<br/>Claude Code · Cursor]
+    C --> D[Tests · lint · build]
+    D --> E[Code review]
+    E --> F[CI/CD → staging]
+    D -. fails .-> C
+```
+
+- **Coding agents** — Claude Code, Cursor and GitHub Copilot for implementation, refactoring and migrations.
+- **Spec-driven development** — with OpenSpec, every AI-made change is proposed, implemented, verified and archived.
+- **Project rules for agents** — `AGENTS.md`, `CLAUDE.md` and custom agent skills so the AI follows the project's conventions.
+- **AI across the cycle** — user story analysis, test generation, code review, documentation and video evidence.
+- **Quality gates** — nothing is done until tests, lint and build pass in CI.
+
+## 🚀 Recent work
+
+Client projects live in private repositories; happy to walk through them in an interview.
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **One Way Travel** | Booking and transfer management: passengers, airlines, daily schedules, exportable reports, automatic email and WhatsApp reminders. Built with a spec-driven AI workflow. | Laravel 13 · Vue 3 · Quasar · Pinia · TypeScript · GitLab CI |
+| **SmartDev** | Corporate website and admin panel. Migrated from Next.js + Prisma to React + Laravel with Claude Code, with server-side SEO and automatic deployment on every push. | React · Vite · TanStack Query · Tailwind v4 · Laravel 12 · GitLab CI |
+
+## 🛠️ Tech stack
+
+**AI tools**
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logoColor=white)
+
+**Frontend**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![Quasar](https://img.shields.io/badge/Quasar-1976D2?style=for-the-badge&logo=quasar&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+
+**Backend & data**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+**DevOps**
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+🇪🇸 Español nativo · 🇬🇧 English (B1) — Feel free to reach out in either language.
