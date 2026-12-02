@@ -10,6 +10,8 @@ I build complete web products, from spec to production, with an AI-augmented wor
 [![Email](https://img.shields.io/badge/Email-xjavierx1995%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:xjavierx1995@gmail.com)
 ![Open to remote roles](https://img.shields.io/badge/Open_to-remote_full--stack_roles-2ea44f?style=flat)
 
+🎬 **Profile video (42 s):** [English](https://youtu.be/lJfqOeudZPw) · [Español](https://youtu.be/ofv6PFDP9E0)
+
 ---
 
 ## 🤖 How I build with AI
